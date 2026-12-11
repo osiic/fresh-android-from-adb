@@ -20,6 +20,7 @@ class TestSafety(unittest.TestCase):
             "com.google.android.gms",
             "com.google.android.gsf",
             "com.android.vending",
+            "com.samsung.android.app.dressroom",
         ):
             res = check_package_safety(pkg, protected)
             self.assertTrue(res.is_protected, f"{pkg} seharusnya dilindungi")

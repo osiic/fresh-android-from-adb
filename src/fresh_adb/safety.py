@@ -37,6 +37,7 @@ CORE_ANDROID_PACKAGES: frozenset[str] = frozenset(
         "com.android.bluetooth",
         "com.android.keychain",
         "com.android.inputdevices",
+        "com.samsung.android.app.dressroom",
     }
 )
 
