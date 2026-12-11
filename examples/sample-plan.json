@@ -1,0 +1,29 @@
+{
+  "summary": "Contoh rencana debloat aman: pertahankan inti sistem + Play Store, bersihkan bloatware & telemetry.",
+  "items": [
+    {
+      "package": "com.google.android.gms",
+      "action": "KEEP_CRITICAL",
+      "risk_level": "high",
+      "reason": "Google Play Services dibutuhkan untuk login, notifikasi, dan aplikasi perbankan."
+    },
+    {
+      "package": "com.android.vending",
+      "action": "KEEP_CRITICAL",
+      "risk_level": "high",
+      "reason": "Google Play Store untuk instalasi dan update aplikasi."
+    },
+    {
+      "package": "com.google.android.videos",
+      "action": "DISABLE",
+      "risk_level": "low",
+      "reason": "Google TV tidak digunakan; dinonaktifkan agar tidak memakan RAM background."
+    },
+    {
+      "package": "com.facebook.appmanager",
+      "action": "UNINSTALL",
+      "risk_level": "low",
+      "reason": "Layanan background preinstall Facebook yang tidak diperlukan."
+    }
+  ]
+}
